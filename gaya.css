@@ -1,0 +1,650 @@
+html {
+  scroll-padding-top: 100px;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-size: 200px;
+  margin: 0;
+  text-align: center;
+  overflow-x: hidden;
+  background-image: url(asset/3167206.jpg);
+}
+
+
+.logo img {
+  background-color: #8f9797;
+  width: 50px;
+  position: fixed;
+  left: 20px;
+  border-radius: 20%;
+  transition: background-color 0.3s ease, tranform 0.3s ease, border-radius 0.3s ease;
+  -webkit-transition: background-color 0.3s ease, tranform 0.3s ease, border-radius 0.3s ease;
+  -moz-transition: background-color 0.3s ease, tranform 0.3s ease, border-radius 0.3s ease;
+  -ms-transition: background-color 0.3s ease, tranform 0.3s ease, border-radius 0.3s ease;
+  -o-transition: background-color 0.3s ease, tranform 0.3s ease, border-radius 0.3s ease;
+}
+
+.logo img:hover {
+  transform: scale(1.1);
+  background-color: white;
+  -webkit-transform: scale(1.1);
+  -moz-transform: scale(1.1);
+  -ms-transform: scale(1.1);
+  -o-transform: scale(1.1);
+}
+
+/* conteiner 1 awal */
+.conteiner-1 {
+  border: 1px solid rgb(255, 255, 255);
+  background-color: #121826d3;
+  width: 80%;
+  height: 620px;
+  margin: 10px auto 0;
+  border-radius: 50px;
+  -webkit-border-radius: 50px;
+  -moz-border-radius: 50px;
+  -ms-border-radius: 50px;
+  -o-border-radius: 50px;
+}
+
+/* Judul awal */
+.judulweb h1 {
+  font: normal small-caps 700 80px "montserrat", sans-serif;
+  animation: gradient-animation 2.5s infinite alternate;
+  background-image: radial-gradient(circle farthest-corner at 10% 20%, rgba(7, 104, 150, 0.85) 15.9%, #06faee 32.3%);
+  text-align: center;
+  font-optical-sizing: auto;
+  background-clip: text;
+  display: inline-block;
+  margin-top: 25px;
+  margin: 20px auto 25px;
+  -webkit-background-clip: text;
+  color: transparent;
+  background-size: 350%;
+  filter: drop-shadow(1px 1px 2px #06faee);
+  transition: transform 0.5s ease;
+  -webkit-filter: drop-shadow(1px 1px 2px #06faee);
+  -webkit-animation: gradient-animation 2.5s infinite alternate;
+}
+
+.judulweb h1:hover {
+  color: rgb(243, 243, 243);
+  transform: scale(1.1);
+  -webkit-transform: scale(1.1);
+  -moz-transform: scale(1.1);
+  -ms-transform: scale(1.1);
+  -o-transform: scale(1.1);
+}
+
+.judulweb p {
+  color: rgb(255, 255, 255);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 22px;
+  margin: 0 100px 0;
+}
+
+
+/* Judul akhir */
+
+/* cover awal  */
+
+
+.divtoro a {
+  margin-top: 50px;
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, .3);
+  font-size: 50px;
+  background-image: linear-gradient(90deg, rgba(4, 114, 114, 1) 40%, rgb(255, 255, 255) 50%, rgba(4, 114, 114, 1) 60%);
+  animation: gradient-animation 5s infinite reverse;
+  background-size: 300%;
+  color: transparent;
+  text-decoration: none;
+  display: inline-block;
+  transition: transform 0.5s ease;
+  -webkit-transition: transform 0.5s ease;
+  -moz-transition: transform 0.5s ease;
+  -ms-transition: transform 0.5s ease;
+  -o-transition: transform 0.5s ease;
+  will-change: transform;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-animation: gradient-animation 5s infinite reverse;
+}
+
+.divtoro a:hover {
+  color: #fac106;
+  text-decoration: none;
+  transform: scale(1.1);
+  text-shadow: 0px 0px 15px rgba(255, 255, 255, 1);
+}
+
+.shoutcut-kartu a:active {
+  color: red;
+}
+
+/* kartu dimas/haris awal */
+.divdimasharis {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 70px;
+  margin: 0 auto 75px;
+
+}
+
+.divdimasharis a {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  color: transparent;
+  background-image: linear-gradient(90deg, rgba(4, 114, 114, 1) 40%, rgb(255, 255, 255) 50%, rgba(4, 114, 114, 1) 60%);
+  animation: gradient-animation 5s infinite reverse;
+  background-size: 300%;
+  color: transparent;
+  will-change: transform;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-animation: gradient-animation 5s infinite reverse;
+  text-decoration: none;
+  font-size: 40px;
+  display: inline-block;
+  transition: transform 0.5s ease;
+}
+
+.divdimasharis a:hover {
+  color: white;
+  transform: scale(1.1);
+  text-shadow: 0px 0px 15px rgba(255, 255, 255, 1);
+  -webkit-transform: scale(1.1);
+  -moz-transform: scale(1.1);
+  -ms-transform: scale(1.1);
+  -o-transform: scale(1.1);
+}
+
+.divdimasharis a:active {
+  color: red;
+}
+
+.divharis {
+  text-align: right;
+}
+
+/* kartu dimas/haris akhir */
+
+/* gambar awal */
+.conteiner01 {
+  background-color: #b4b8b6;
+  margin: 50px auto;
+  border-radius: 20px;
+  padding: 10px;
+  width: 600px;
+  box-shadow: 0px 0px 50px rgba(0, 0, 0, 1);
+  -webkit-border-radius: 20px;
+  -moz-border-radius: 20px;
+  -ms-border-radius: 20px;
+  -o-border-radius: 20px;
+}
+
+.conteiner-gambar li,
+.conteiner-gambar li img,
+.conteiner-gambar li span {
+  border-radius: 50%;
+}
+
+.conteiner-gambar li {
+  width: 120px;
+  height: 120px;
+  overflow: hidden;
+  border: 3px solid #666;
+  position: relative;
+  transition: 0.8s;
+  float: left;
+  margin: auto 37px;
+  justify-content: center;
+  -webkit-transition: 0.8s;
+  -moz-transition: 0.8s;
+  -ms-transition: 0.8s;
+  -o-transition: 0.8s;
+}
+
+.conteiner-gambar li img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+.conteiner-gambar li span {
+  display: block;
+  width: 120px;
+  height: 120px;
+  background-color: rgba(0, 0, 0, .3);
+  position: absolute;
+  top: 0;
+  text-align: center;
+  line-height: 120px;
+  color: rgb(255, 255, 255);
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.9);
+  opacity: 0;
+  transition: 0.3s;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  -o-transition: 0.3s;
+}
+
+
+.conteiner-gambar li a:hover span {
+  opacity: 1;
+}
+
+.conteiner-gambar li:hover {
+  box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.8);
+  border: 3px solid white;
+}
+
+
+.clear {
+  clear: both;
+}
+
+.overlay {
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0);
+  top: 0;
+  right: 0;
+  z-index: 999;
+  transition: .8;
+  opacity: 0;
+  overflow: hidden;
+  width: 0;
+  height: 0;
+  padding: 50px;
+  -webkit-transition: .8;
+  -moz-transition: .8;
+  -ms-transition: .8;
+  -o-transition: .8;
+}
+
+.overlay:target {
+  height: auto;
+  width: auto;
+  left: 0;
+  bottom: 0;
+  opacity: 1;
+  background-color: rgba(0, 0, 0, .9);
+}
+
+.overlay img {
+  max-height: 100%;
+  border: 3px solid rgba(200, 200, 200, .6);
+  position: relative;
+
+}
+
+.overlay:target img {
+  animation: fadeaja .5s;
+  -webkit-animation: fadeaja .5s;
+}
+
+.overlay .close {
+  text-decoration: none;
+  position: absolute;
+  bottom: 20px;
+  right: 50%;
+  margin-right: -20px;
+  font-size: 40px;
+  border: 3px solid rgba(200, 200, 200, .6);
+  background-color: rgba(200, 200, 200, .5);
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  color: white;
+  opacity: 0;
+  z-index: 999;
+  transition: transform .5s ease;
+  -webkit-transition: transform .5s ease;
+  -moz-transition: transform .5s ease;
+  -ms-transition: transform .5s ease;
+  -o-transition: transform .5s ease;
+  will-change: transform;
+}
+
+.overlay .close:hover {
+  background-color: rgba(200, 200, 200, .9);
+  color: black;
+  transform: translateY(-10px);
+  -webkit-transform: translateY(-10px);
+  -moz-transform: translateY(-10px);
+  -ms-transform: translateY(-10px);
+  -o-transform: translateY(-10px);
+}
+
+.overlay:target .close {
+  animation: fadeaja 1s .5s forwards;
+  -webkit-animation: fadeaja 1s .5s forwards;
+}
+
+.overlayig a {
+  position: absolute;
+  top: 150px;
+  left: 50%;
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  text-decoration: none;
+  color: white;
+  transform: translateX(-50%);
+  -webkit-transform: translateX(-50%);
+  -moz-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  -o-transform: translateX(-50%);
+  background: rgba(200, 200, 200, .7);
+  font-size: 20px;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  transition: transform .6s ease;
+  -webkit-transition: transform .6s ease;
+  -moz-transition: transform .6s ease;
+  -ms-transition: transform .6s ease;
+  -o-transition: transform .6s ease;
+  will-change: transform;
+}
+
+.overlayig a:hover {
+  transform: scale(1.1) translateX(-50%);
+  -webkit-transform: scale(1.1) translateX(-50%);
+  -moz-transform: scale(1.1) translateX(-50%);
+  -ms-transform: scale(1.1) translateX(-50%);
+  -o-transform: scale(1.1) translateX(-50%);
+}
+
+.overlayig a span {
+  font-size: 11px;
+  background: rgba(0, 0, 0, .7);
+}
+
+/* gambar akhir */
+/* conteiner 1 akhir */
+
+
+/* conteiner 2 awal */
+.conteiner-2 {
+  background-color: #ffffff;
+  height: 280px;
+  margin-top: 150px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  border-radius: 25px;
+  box-shadow: 13px 12px 5px rgba(0, 0, 0, 0.7);
+  -webkit-border-radius: 25px;
+  -moz-border-radius: 25px;
+  -ms-border-radius: 25px;
+  -o-border-radius: 25px;
+  transition: height .5s;
+  -webkit-transition: height .5s;
+  -moz-transition: height .5s;
+  -ms-transition: height .5s;
+  -o-transition: height .5s;
+}
+
+.conteiner-2 h2 {
+  margin-top: 15px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  display: inline-block;
+  font-size: 25px;
+  text-shadow: 0px 2px 1px rgba(0, 0, 0, .7) ;
+  font-family: "Montserrat", sans-serif;
+  
+}
+
+.conteiner-gallery{
+  justify-content: center;
+  display: flex;
+  gap: 100px;
+}
+
+.conteiner-gallery .foto-gallery{
+  float: left;
+  margin: 0 10px;
+}
+
+
+.foto-gallery a {
+  position: relative;
+  display: inline-block;
+}
+
+.foto-gallery img {
+  height: 200px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 2px solid rgb(0, 0, 0, 0.6);
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, .5);
+  object-fit: cover;
+  transition: .4s;
+  will-change: transform;
+  -webkit-transition: .4s;
+  -moz-transition: .4s;
+  -ms-transition: .4s;
+  -o-transition: .4s;
+  
+}
+
+
+.foto-gallery span {
+  background: linear-gradient(0deg,rgba(0, 0, 0, 0.8) 15%, rgba(255, 255, 255, 0) 60%);
+  z-index: 9999;
+  display: block;
+  width: 154px;
+  height: 203px;
+  position: absolute;
+  text-align: center;
+  line-height: 350px;
+  top: 0;
+  bottom: 0;
+  border-radius: 20px ;
+  color: #ffffff;
+  opacity: 0;
+  overflow: hidden;
+  z-index: 99;
+  transition: .4s;
+  will-change: transform;
+  font-family: "Roboto Mono", monospace;
+  -webkit-transition: .4s;
+  -moz-transition: .4s;
+  -ms-transition: .4s;
+  -o-transition: .4s;
+}
+.foto-gallery a:hover span{
+  opacity: 1;
+}
+.foto-gallery a:hover img{
+  box-shadow: 2px 2px 2px rgba(0, 0, 0, .7);
+}
+
+.foto-gallery a:hover img,
+.foto-gallery a:hover span{
+  transform: scale(1.1);
+}
+
+
+.gallery-img {
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0);
+  top: 0;
+  right: 0;
+  z-index: 999;
+  transition: .8;
+  opacity: 0;
+  overflow: hidden;
+  width: 0;
+  height: 0;
+  padding: 70px;
+
+
+
+}
+
+.gallery-img:target{
+  height: auto;
+  width: auto;
+  left: 0;
+  bottom: 0;
+  opacity: 1;
+  background-color: rgba(0, 0, 0, .9);
+
+}
+
+.gallery-img img{
+  max-height: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 10%;
+  -webkit-border-radius: 10%;
+  -moz-border-radius: 10%;
+  -ms-border-radius: 10%;
+  -o-border-radius: 10%;
+  position: relative;
+}
+
+.gallery-img a{
+  position: absolute;
+  font-size: 25px;
+  text-decoration: none;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.5);
+  padding: 5px;
+  transform: (50%,50%);
+  transition: transform .3s ease;
+  color: rgba(255, 255, 255, 0.7);
+  -webkit-transition: transform .3s ease;
+  -moz-transition: transform .3s ease;
+  -ms-transition: transform .3s ease;
+  -o-transition: transform .3s ease;
+  opacity: 0;
+}
+
+
+.gallery-img:target img{
+  animation: fadeaja .7s;
+  -webkit-animation: fadeaja .7s;
+}
+
+.gallery-img:target a{
+  animation: fadeaja 2s  forwards;
+  -webkit-animation: fadeaja 2s  forwards;
+}
+
+.gallery-img:target a:hover{
+  background-color: rgba(200, 200, 200, .8);
+  color: black;
+}
+
+.conteiner-2:hover {
+  height: 290px ;
+}
+
+
+
+/* conteiner 2 akhir */
+
+/* end awal */
+.end{
+  width: 100%;
+  margin-top: 100px;
+  margin: 100px 0 0 0;
+  padding: 0;
+  height: 250px;
+  background-color: #141720;
+  text-align: center;
+  left: 0;
+  position: absolute;
+  border-top: 3px solid rgb(255, 255, 255);
+
+  }
+
+  .end ul{
+  margin: auto;
+  }
+  .end li{
+  text-align: center;
+  margin:100px 100px 100px 100px ;
+  display: inline-block;
+  font-weight: bold;
+  font: normal small-caps 700 20px "montserrat", sans-serif;
+  transition:  .4s ease-in;
+  -webkit-transition:  .4s ease-in;
+  -moz-transition:  .4s ease-in;
+  -ms-transition:  .4s ease-in;
+  -o-transition:  .4s ease-in;
+  will-change: transform;
+  border-radius: 40px;
+  padding: 5px;
+  -webkit-border-radius: 40px;
+  -moz-border-radius: 40px;
+  -ms-border-radius: 40px;
+  -o-border-radius: 40px;
+  border-right: 5px solid white;
+  border-left: 5px solid white;
+}
+
+.end li a{
+  color: white;
+  text-decoration: none;
+  
+}
+
+.end li:hover{
+  transform: translateY(-15px);
+  -webkit-transform: translateY(-15px);
+  -moz-transform: translateY(-15px);
+  -ms-transform: translateY(-15px);
+  -o-transform: translateY(-15px);
+  background-color: #06faee60;
+  
+}
+/* end akhir */
+
+
+
+
+/* Animasi */
+
+@keyframes gradient-animation {
+  0% {
+    background-position: left;
+  }
+
+  100% {
+    background-position: right;
+  }
+}
+
+@keyframes fadeaja {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
